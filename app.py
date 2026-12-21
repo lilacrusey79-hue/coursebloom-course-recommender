@@ -50,19 +50,19 @@ def number(value, default, low, high):
 
 st.markdown("""<style>
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@700;800&display=swap');
-.stApp {background:linear-gradient(135deg,#fff 0 35%,#f1f2f2 35% 55%,#fff 55% 75%,#f1f2f2 75%);color:#1d2b2a;}
+.stApp {background:linear-gradient(135deg,#fff 0 35%,#f1f2f2 35% 55%,#fff 55% 75%,#f1f2f2 75%);color:#175653;}
 [data-testid="stSidebar"] {background:#175653;}
 [data-testid="stSidebar"] h2,[data-testid="stSidebar"] p,[data-testid="stSidebar"] label {color:#fff !important;}
 [data-testid="stSidebar"] [data-testid="stFileUploader"] button p {color:#175653 !important;}
 .stApp h3 {background:#175653;color:#fff !important;display:inline-block;padding:6px 18px;
     text-transform:uppercase;font-family:Montserrat,sans-serif;font-size:1.15rem;}
-[data-testid="stText"] {color:#1d2b2a !important;white-space:pre-wrap;}
+[data-testid="stText"] {color:#175653 !important;white-space:pre-wrap;}
 [data-testid="stVerticalBlockBorderWrapper"],[data-testid="stMetric"],[data-testid="stExpander"] {background:#fff;}
 [data-testid="stMetricValue"] {color:#175653 !important;}
 .hero {position:relative;overflow:hidden;padding:20px 4px 26px;min-height:230px;}
-.hero .script {font-family:'Great Vibes',cursive;font-size:5rem;line-height:1;color:#111;}
+.hero .script {font-family:'Great Vibes',cursive;font-size:5rem;line-height:1;color:#175653;}
 .hero .big {font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1;color:#175653;}
-.hero .sub {max-width:430px;margin-top:14px;color:#333;}
+.hero .sub {max-width:430px;margin-top:14px;color:#175653;}
 .hero .circle {position:absolute;right:-40px;top:-30px;width:270px;height:270px;border-radius:50%;
     background:#175653;border:12px solid #fff;box-shadow:0 0 0 14px #175653;}
 .hero .dots {position:absolute;right:270px;bottom:10px;width:130px;height:60px;
@@ -71,18 +71,26 @@ st.markdown("""<style>
 /* readable in both light and dark themes */
 [data-testid="stMain"] label p,[data-testid="stMain"] [data-testid="stMetricLabel"] p,
 [data-testid="stMain"] [data-testid="stMarkdownContainer"] p,[data-testid="stMain"] summary,
-[data-testid="stMain"] [data-testid="stCaptionContainer"] {color:#1d2b2a !important;}
+[data-testid="stMain"] [data-testid="stCaptionContainer"] {color:#175653 !important;}
 .stApp button[kind="secondary"],.stApp [data-testid="stBaseButton-secondary"] {background:#fff;border:2px solid #175653;}
 .stApp button[kind="secondary"] p,.stApp [data-testid="stBaseButton-secondary"] p {color:#175653 !important;}
 .stApp button[kind="primary"],.stApp [data-testid="stBaseButton-primary"] {background:#175653;border-color:#175653;}
 .stApp button[kind="primary"] p,.stApp [data-testid="stBaseButton-primary"] p {color:#fff !important;}
 .stApp textarea,.stApp input,.stApp [data-baseweb="textarea"],.stApp [data-baseweb="input"],
 .stApp [data-baseweb="base-input"],.stApp [data-baseweb="select"] > div,
-.stApp [data-testid="stFileUploaderDropzone"] {background:#fff !important;color:#1d2b2a !important;}
+.stApp [data-testid="stFileUploaderDropzone"] {background:#fff !important;color:#175653 !important;}
 .stApp textarea::placeholder {color:#667 !important;}
-.stApp [data-baseweb="select"] input,.stApp [data-baseweb="select"] div {color:#1d2b2a;}
-[data-baseweb="popover"] ul,[data-baseweb="popover"] li {background:#fff !important;color:#1d2b2a !important;}
+.stApp [data-baseweb="select"] input,.stApp [data-baseweb="select"] div {color:#175653;}
+[data-baseweb="popover"] ul,[data-baseweb="popover"] li {background:#fff !important;color:#175653 !important;}
 .stApp [data-baseweb="tab"] p {color:#175653 !important;}
+.stApp [data-testid="stAlert"] > div,.stApp [data-testid="stAlertContainer"] {background:#dcebea !important;}
+.stApp [data-testid="stAlert"] p,.stApp [data-testid="stAlert"] li {color:#175653 !important;}
+.hero .dots {right:250px !important;bottom:0 !important;}
+.hero .sub {max-width:min(430px,55%) !important;}
+[data-testid="stHeader"] {background:#fff !important;}
+[data-testid="stHeader"] * {color:#175653 !important;}
+.stApp [data-testid="stMetricValue"],[data-testid="stExpander"] summary * {color:#175653 !important;}
+[data-testid="stJson"],[data-testid="stCode"] {background:#eef5f4 !important;}
 </style>
 <div class="hero"><div class="circle"></div><div class="dots"></div>
 <div class="script">Online</div><div class="big">COURSE</div>
