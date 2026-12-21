@@ -68,6 +68,21 @@ st.markdown("""<style>
 .hero .dots {position:absolute;right:270px;bottom:10px;width:130px;height:60px;
     background:radial-gradient(#175653 4px,transparent 5px) 0 0/22px 20px;}
 @media (max-width:800px) {.hero .circle,.hero .dots {display:none;}}
+/* readable in both light and dark themes */
+[data-testid="stMain"] label p,[data-testid="stMain"] [data-testid="stMetricLabel"] p,
+[data-testid="stMain"] [data-testid="stMarkdownContainer"] p,[data-testid="stMain"] summary,
+[data-testid="stMain"] [data-testid="stCaptionContainer"] {color:#1d2b2a !important;}
+.stApp button[kind="secondary"],.stApp [data-testid="stBaseButton-secondary"] {background:#fff;border:2px solid #175653;}
+.stApp button[kind="secondary"] p,.stApp [data-testid="stBaseButton-secondary"] p {color:#175653 !important;}
+.stApp button[kind="primary"],.stApp [data-testid="stBaseButton-primary"] {background:#175653;border-color:#175653;}
+.stApp button[kind="primary"] p,.stApp [data-testid="stBaseButton-primary"] p {color:#fff !important;}
+.stApp textarea,.stApp input,.stApp [data-baseweb="textarea"],.stApp [data-baseweb="input"],
+.stApp [data-baseweb="base-input"],.stApp [data-baseweb="select"] > div,
+.stApp [data-testid="stFileUploaderDropzone"] {background:#fff !important;color:#1d2b2a !important;}
+.stApp textarea::placeholder {color:#667 !important;}
+.stApp [data-baseweb="select"] input,.stApp [data-baseweb="select"] div {color:#1d2b2a;}
+[data-baseweb="popover"] ul,[data-baseweb="popover"] li {background:#fff !important;color:#1d2b2a !important;}
+.stApp [data-baseweb="tab"] p {color:#175653 !important;}
 </style>
 <div class="hero"><div class="circle"></div><div class="dots"></div>
 <div class="script">Online</div><div class="big">COURSE</div>
