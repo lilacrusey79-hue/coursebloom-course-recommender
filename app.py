@@ -49,13 +49,29 @@ def number(value, default, low, high):
 
 
 st.markdown("""<style>
-.stApp {background:#FFFFFF;}
-[data-testid="stSidebar"] {background:#EAF2FF;}
-h1,h2,h3,p,label,[data-testid="stMetricValue"] {color:#1746A2;}
-.hero {background:linear-gradient(120deg,#1746A2,#3978E8);padding:28px;border-radius:20px;text-align:center;margin-bottom:18px;}
-.hero h1,.hero p {color:white !important;}
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@700;800&display=swap');
+.stApp {background:linear-gradient(135deg,#fff 0 35%,#f1f2f2 35% 55%,#fff 55% 75%,#f1f2f2 75%);color:#1d2b2a;}
+[data-testid="stSidebar"] {background:#175653;}
+[data-testid="stSidebar"] h2,[data-testid="stSidebar"] p,[data-testid="stSidebar"] label {color:#fff !important;}
+[data-testid="stSidebar"] [data-testid="stFileUploader"] button p {color:#175653 !important;}
+.stApp h3 {background:#175653;color:#fff !important;display:inline-block;padding:6px 18px;
+    text-transform:uppercase;font-family:Montserrat,sans-serif;font-size:1.15rem;}
+[data-testid="stText"] {color:#1d2b2a !important;white-space:pre-wrap;}
+[data-testid="stVerticalBlockBorderWrapper"],[data-testid="stMetric"],[data-testid="stExpander"] {background:#fff;}
+[data-testid="stMetricValue"] {color:#175653 !important;}
+.hero {position:relative;overflow:hidden;padding:20px 4px 26px;min-height:230px;}
+.hero .script {font-family:'Great Vibes',cursive;font-size:5rem;line-height:1;color:#111;}
+.hero .big {font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1;color:#175653;}
+.hero .sub {max-width:430px;margin-top:14px;color:#333;}
+.hero .circle {position:absolute;right:-40px;top:-30px;width:270px;height:270px;border-radius:50%;
+    background:#175653;border:12px solid #fff;box-shadow:0 0 0 14px #175653;}
+.hero .dots {position:absolute;right:270px;bottom:10px;width:130px;height:60px;
+    background:radial-gradient(#175653 4px,transparent 5px) 0 0/22px 20px;}
+@media (max-width:800px) {.hero .circle,.hero .dots {display:none;}}
 </style>
-<div class="hero"><h1>💙 CourseBloom</h1><p>Your AI-powered personal learning planner</p></div>""",
+<div class="hero"><div class="circle"></div><div class="dots"></div>
+<div class="script">Online</div><div class="big">COURSE</div>
+<div class="sub">CourseBloom turns your goal and free time into a course path in the right order.</div></div>""",
     unsafe_allow_html=True)
 
 QUOTES = [
