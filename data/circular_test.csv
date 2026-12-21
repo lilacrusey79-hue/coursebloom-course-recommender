@@ -1,0 +1,121 @@
+course_id,title,provider,level,hours,skills_taught,prerequisite_id
+C001,Excel: Beginner,DemoAcademy,Beginner,8,Excel;Data Analysis,C003
+C002,Excel: Intermediate,PracticeHub,Intermediate,12,Excel;Data Analysis,C001
+C003,Excel: Advanced,SampleLearn,Advanced,16,Excel;Data Analysis,C002
+C004,SQL: Beginner,DemoAcademy,Beginner,10,SQL;Data Analysis,
+C005,SQL: Intermediate,PracticeHub,Intermediate,14,SQL;Data Analysis,C004
+C006,SQL: Advanced,SampleLearn,Advanced,18,SQL;Data Analysis,C005
+C007,Python: Beginner,DemoAcademy,Beginner,12,Python;Data Analysis,
+C008,Python: Intermediate,PracticeHub,Intermediate,16,Python;Data Analysis,C007
+C009,Python: Advanced,SampleLearn,Advanced,20,Python;Data Analysis,C008
+C010,Statistics: Beginner,DemoAcademy,Beginner,8,Statistics;Data Analysis,
+C011,Statistics: Intermediate,PracticeHub,Intermediate,12,Statistics;Data Analysis,C010
+C012,Statistics: Advanced,SampleLearn,Advanced,16,Statistics;Data Analysis,C011
+C013,Data Visualization: Beginner,DemoAcademy,Beginner,10,Data Visualization;Data Analysis,
+C014,Data Visualization: Intermediate,PracticeHub,Intermediate,14,Data Visualization;Data Analysis,C013
+C015,Data Visualization: Advanced,SampleLearn,Advanced,18,Data Visualization;Data Analysis,C014
+C016,HTML: Beginner,DemoAcademy,Beginner,8,HTML;Web Development,
+C017,HTML: Intermediate,PracticeHub,Intermediate,12,HTML;Web Development,C016
+C018,HTML: Advanced,SampleLearn,Advanced,16,HTML;Web Development,C017
+C019,CSS: Beginner,DemoAcademy,Beginner,10,CSS;Web Development,
+C020,CSS: Intermediate,PracticeHub,Intermediate,14,CSS;Web Development,C019
+C021,CSS: Advanced,SampleLearn,Advanced,18,CSS;Web Development,C020
+C022,JavaScript: Beginner,DemoAcademy,Beginner,12,JavaScript;Web Development,
+C023,JavaScript: Intermediate,PracticeHub,Intermediate,16,JavaScript;Web Development,C022
+C024,JavaScript: Advanced,SampleLearn,Advanced,20,JavaScript;Web Development,C023
+C025,React: Beginner,DemoAcademy,Beginner,8,React;Web Development,
+C026,React: Intermediate,PracticeHub,Intermediate,12,React;Web Development,C025
+C027,React: Advanced,SampleLearn,Advanced,16,React;Web Development,C026
+C028,Node.js: Beginner,DemoAcademy,Beginner,10,Node.js;Web Development,
+C029,Node.js: Intermediate,PracticeHub,Intermediate,14,Node.js;Web Development,C028
+C030,Node.js: Advanced,SampleLearn,Advanced,18,Node.js;Web Development,C029
+C031,Python for ML: Beginner,DemoAcademy,Beginner,8,Python for ML;Machine Learning,
+C032,Python for ML: Intermediate,PracticeHub,Intermediate,12,Python for ML;Machine Learning,C031
+C033,Python for ML: Advanced,SampleLearn,Advanced,16,Python for ML;Machine Learning,C032
+C034,Linear Algebra: Beginner,DemoAcademy,Beginner,10,Linear Algebra;Machine Learning,
+C035,Linear Algebra: Intermediate,PracticeHub,Intermediate,14,Linear Algebra;Machine Learning,C034
+C036,Linear Algebra: Advanced,SampleLearn,Advanced,18,Linear Algebra;Machine Learning,C035
+C037,Scikit-learn: Beginner,DemoAcademy,Beginner,12,Scikit-learn;Machine Learning,
+C038,Scikit-learn: Intermediate,PracticeHub,Intermediate,16,Scikit-learn;Machine Learning,C037
+C039,Scikit-learn: Advanced,SampleLearn,Advanced,20,Scikit-learn;Machine Learning,C038
+C040,Deep Learning: Beginner,DemoAcademy,Beginner,8,Deep Learning;Machine Learning,
+C041,Deep Learning: Intermediate,PracticeHub,Intermediate,12,Deep Learning;Machine Learning,C040
+C042,Deep Learning: Advanced,SampleLearn,Advanced,16,Deep Learning;Machine Learning,C041
+C043,MLOps: Beginner,DemoAcademy,Beginner,10,MLOps;Machine Learning,
+C044,MLOps: Intermediate,PracticeHub,Intermediate,14,MLOps;Machine Learning,C043
+C045,MLOps: Advanced,SampleLearn,Advanced,18,MLOps;Machine Learning,C044
+C046,Linux: Beginner,DemoAcademy,Beginner,8,Linux;Cloud,
+C047,Linux: Intermediate,PracticeHub,Intermediate,12,Linux;Cloud,C046
+C048,Linux: Advanced,SampleLearn,Advanced,16,Linux;Cloud,C047
+C049,Networking: Beginner,DemoAcademy,Beginner,10,Networking;Cloud,
+C050,Networking: Intermediate,PracticeHub,Intermediate,14,Networking;Cloud,C049
+C051,Networking: Advanced,SampleLearn,Advanced,18,Networking;Cloud,C050
+C052,AWS: Beginner,DemoAcademy,Beginner,12,AWS;Cloud,
+C053,AWS: Intermediate,PracticeHub,Intermediate,16,AWS;Cloud,C052
+C054,AWS: Advanced,SampleLearn,Advanced,20,AWS;Cloud,C053
+C055,Docker: Beginner,DemoAcademy,Beginner,8,Docker;Cloud,
+C056,Docker: Intermediate,PracticeHub,Intermediate,12,Docker;Cloud,C055
+C057,Docker: Advanced,SampleLearn,Advanced,16,Docker;Cloud,C056
+C058,Kubernetes: Beginner,DemoAcademy,Beginner,10,Kubernetes;Cloud,
+C059,Kubernetes: Intermediate,PracticeHub,Intermediate,14,Kubernetes;Cloud,C058
+C060,Kubernetes: Advanced,SampleLearn,Advanced,18,Kubernetes;Cloud,C059
+C061,Security Basics: Beginner,DemoAcademy,Beginner,8,Security Basics;Cybersecurity,
+C062,Security Basics: Intermediate,PracticeHub,Intermediate,12,Security Basics;Cybersecurity,C061
+C063,Security Basics: Advanced,SampleLearn,Advanced,16,Security Basics;Cybersecurity,C062
+C064,Network Security: Beginner,DemoAcademy,Beginner,10,Network Security;Cybersecurity,
+C065,Network Security: Intermediate,PracticeHub,Intermediate,14,Network Security;Cybersecurity,C064
+C066,Network Security: Advanced,SampleLearn,Advanced,18,Network Security;Cybersecurity,C065
+C067,Cryptography: Beginner,DemoAcademy,Beginner,12,Cryptography;Cybersecurity,
+C068,Cryptography: Intermediate,PracticeHub,Intermediate,16,Cryptography;Cybersecurity,C067
+C069,Cryptography: Advanced,SampleLearn,Advanced,20,Cryptography;Cybersecurity,C068
+C070,Ethical Hacking: Beginner,DemoAcademy,Beginner,8,Ethical Hacking;Cybersecurity,
+C071,Ethical Hacking: Intermediate,PracticeHub,Intermediate,12,Ethical Hacking;Cybersecurity,C070
+C072,Ethical Hacking: Advanced,SampleLearn,Advanced,16,Ethical Hacking;Cybersecurity,C071
+C073,Incident Response: Beginner,DemoAcademy,Beginner,10,Incident Response;Cybersecurity,
+C074,Incident Response: Intermediate,PracticeHub,Intermediate,14,Incident Response;Cybersecurity,C073
+C075,Incident Response: Advanced,SampleLearn,Advanced,18,Incident Response;Cybersecurity,C074
+C076,Kotlin: Beginner,DemoAcademy,Beginner,8,Kotlin;Mobile Development,
+C077,Kotlin: Intermediate,PracticeHub,Intermediate,12,Kotlin;Mobile Development,C076
+C078,Kotlin: Advanced,SampleLearn,Advanced,16,Kotlin;Mobile Development,C077
+C079,Swift: Beginner,DemoAcademy,Beginner,10,Swift;Mobile Development,
+C080,Swift: Intermediate,PracticeHub,Intermediate,14,Swift;Mobile Development,C079
+C081,Swift: Advanced,SampleLearn,Advanced,18,Swift;Mobile Development,C080
+C082,Flutter: Beginner,DemoAcademy,Beginner,12,Flutter;Mobile Development,
+C083,Flutter: Intermediate,PracticeHub,Intermediate,16,Flutter;Mobile Development,C082
+C084,Flutter: Advanced,SampleLearn,Advanced,20,Flutter;Mobile Development,C083
+C085,Mobile UI: Beginner,DemoAcademy,Beginner,8,Mobile UI;Mobile Development,
+C086,Mobile UI: Intermediate,PracticeHub,Intermediate,12,Mobile UI;Mobile Development,C085
+C087,Mobile UI: Advanced,SampleLearn,Advanced,16,Mobile UI;Mobile Development,C086
+C088,Firebase: Beginner,DemoAcademy,Beginner,10,Firebase;Mobile Development,
+C089,Firebase: Intermediate,PracticeHub,Intermediate,14,Firebase;Mobile Development,C088
+C090,Firebase: Advanced,SampleLearn,Advanced,18,Firebase;Mobile Development,C089
+C091,Figma: Beginner,DemoAcademy,Beginner,8,Figma;Design,
+C092,Figma: Intermediate,PracticeHub,Intermediate,12,Figma;Design,C091
+C093,Figma: Advanced,SampleLearn,Advanced,16,Figma;Design,C092
+C094,UX Research: Beginner,DemoAcademy,Beginner,10,UX Research;Design,
+C095,UX Research: Intermediate,PracticeHub,Intermediate,14,UX Research;Design,C094
+C096,UX Research: Advanced,SampleLearn,Advanced,18,UX Research;Design,C095
+C097,Wireframing: Beginner,DemoAcademy,Beginner,12,Wireframing;Design,
+C098,Wireframing: Intermediate,PracticeHub,Intermediate,16,Wireframing;Design,C097
+C099,Wireframing: Advanced,SampleLearn,Advanced,20,Wireframing;Design,C098
+C100,Typography: Beginner,DemoAcademy,Beginner,8,Typography;Design,
+C101,Typography: Intermediate,PracticeHub,Intermediate,12,Typography;Design,C100
+C102,Typography: Advanced,SampleLearn,Advanced,16,Typography;Design,C101
+C103,Prototyping: Beginner,DemoAcademy,Beginner,10,Prototyping;Design,
+C104,Prototyping: Intermediate,PracticeHub,Intermediate,14,Prototyping;Design,C103
+C105,Prototyping: Advanced,SampleLearn,Advanced,18,Prototyping;Design,C104
+C106,Communication: Beginner,DemoAcademy,Beginner,8,Communication;Business,
+C107,Communication: Intermediate,PracticeHub,Intermediate,12,Communication;Business,C106
+C108,Communication: Advanced,SampleLearn,Advanced,16,Communication;Business,C107
+C109,Project Management: Beginner,DemoAcademy,Beginner,10,Project Management;Business,
+C110,Project Management: Intermediate,PracticeHub,Intermediate,14,Project Management;Business,C109
+C111,Project Management: Advanced,SampleLearn,Advanced,18,Project Management;Business,C110
+C112,Agile: Beginner,DemoAcademy,Beginner,12,Agile;Business,
+C113,Agile: Intermediate,PracticeHub,Intermediate,16,Agile;Business,C112
+C114,Agile: Advanced,SampleLearn,Advanced,20,Agile;Business,C113
+C115,Digital Marketing: Beginner,DemoAcademy,Beginner,8,Digital Marketing;Business,
+C116,Digital Marketing: Intermediate,PracticeHub,Intermediate,12,Digital Marketing;Business,C115
+C117,Digital Marketing: Advanced,SampleLearn,Advanced,16,Digital Marketing;Business,C116
+C118,Finance Basics: Beginner,DemoAcademy,Beginner,10,Finance Basics;Business,
+C119,Finance Basics: Intermediate,PracticeHub,Intermediate,14,Finance Basics;Business,C118
+C120,Finance Basics: Advanced,SampleLearn,Advanced,18,Finance Basics;Business,C119
