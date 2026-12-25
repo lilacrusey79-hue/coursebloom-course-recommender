@@ -64,9 +64,6 @@ def number(value, default, low, high):
         return float(default)
 
 
-# --------------------------------------------------
-# COURSEBLOOM DESIGN
-# --------------------------------------------------
 
 st.markdown("""
 <style>
@@ -309,9 +306,6 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 
-# --------------------------------------------------
-# MOTIVATIONAL QUOTES
-# --------------------------------------------------
 
 QUOTES = [
     "💙 Great things happen when you stay consistent.",
@@ -325,10 +319,6 @@ if "quote" not in st.session_state:
 
 st.info(st.session_state.quote)
 
-
-# --------------------------------------------------
-# COURSE CATALOGUE
-# --------------------------------------------------
 
 SAMPLE = Path(__file__).parent / "data" / "course_catalogue.csv"
 
@@ -373,10 +363,6 @@ except (
     st.stop()
 
 
-# --------------------------------------------------
-# CATALOGUE OVERVIEW
-# --------------------------------------------------
-
 a, b, c = st.columns(3)
 
 a.metric("Courses", len(df), border=True)
@@ -420,9 +406,6 @@ if bad:
     )
 
 
-# --------------------------------------------------
-# GROQ API CONFIGURATION
-# --------------------------------------------------
 
 key = secret("GROQ_API_KEY")
 
@@ -435,9 +418,6 @@ if not key:
 client = Groq(api_key=key)
 
 
-# --------------------------------------------------
-# STEP 1: DESCRIBE YOUR GOAL
-# --------------------------------------------------
 
 st.subheader("1. Describe your goal")
 
@@ -504,9 +484,6 @@ if st.button("Read my goal", type="primary"):
             )
 
 
-# --------------------------------------------------
-# STEP 2: CHECK YOUR DETAILS
-# --------------------------------------------------
 
 info = st.session_state.get("info")
 
@@ -601,10 +578,6 @@ settings = (
 
 st.caption(f"Time available: {budget:g} hours")
 
-
-# --------------------------------------------------
-# BUILD LEARNING PATH
-# --------------------------------------------------
 
 if st.button("Build my path", type="primary"):
 
@@ -702,9 +675,6 @@ if st.button("Build my path", type="primary"):
         )
 
 
-# --------------------------------------------------
-# STEP 3: YOUR LEARNING PATH
-# --------------------------------------------------
 
 result = st.session_state.get("result")
 
@@ -761,9 +731,6 @@ if gaps:
     )
 
 
-# --------------------------------------------------
-# WEEKLY SCHEDULE AND TIMELINE
-# --------------------------------------------------
 
 schedule = planner.weekly_schedule(path_df, weekly)
 
@@ -791,11 +758,6 @@ path_tab, time_tab, week_tab = st.tabs(
     ["Courses", "Timeline", "Weekly schedule"]
 )
 
-
-# --------------------------------------------------
-# COURSES TAB
-# --------------------------------------------------
-
 with path_tab:
 
     for step, (item, row) in enumerate(
@@ -815,11 +777,7 @@ with path_tab:
             )
 
             st.text(item["reason"])
-
-
-# --------------------------------------------------
-# TIMELINE TAB
-# --------------------------------------------------
+            
 
 with time_tab:
 
@@ -856,10 +814,6 @@ with time_tab:
         "Courses that share a week are studied one after the other."
     )
 
-
-# --------------------------------------------------
-# WEEKLY SCHEDULE TAB
-# --------------------------------------------------
 
 with week_tab:
 
