@@ -4,6 +4,7 @@
 Name: Divyadharshini V
 
 Course: Generative Artificial Intelligence (Generative AI)
+
 Project: AI-54 – Online Course Recommender
 
 ## Problem
@@ -47,10 +48,18 @@ https://coursebloom-course-recommender-dmteep35cynqqfu8qly6xh.streamlit.app/
 
 ## Skills & Technologies
 Programming: Python
+
 Libraries: Pandas
+
 Application Development: Streamlit
+
 AI Integration: Groq API and Large Language Models
+
 Prompt Handling: Working with structured prompts and JSON responses
+
 Data Handling: CSV datasets and course filtering
+
 Development Practices: Testing, debugging, and input validation
+
 Version Control: Git and GitHub
+
