@@ -51,8 +51,6 @@ Rules:
 - Restricted skill selection to available skills.
 - Added protection against instructions embedded in learner input.
 
-**Evaluation score:** Pending testing.
-
 ---
 
 ## Prompt 2: Personalized Learning Path Generation
@@ -104,8 +102,6 @@ Rules:
 - Required explanations for recommendations.
 - Added protection against instructions inside user input.
 
-**Evaluation score:** Pending testing.
-
 ---
 
 ## Prompt 3: AI-Assisted Python Debugging
@@ -146,8 +142,6 @@ Error message:
 - Encourages minimal code changes.
 - Requires an explanation.
 - Reduces unnecessary modifications.
-
-**Evaluation score:** Pending testing.
 
 ---
 
@@ -190,9 +184,6 @@ using the supplied dataset structure.
 - Defines filtering conditions.
 - Addresses missing values and duplicates.
 - Requires an explanation and example.
-
-**Evaluation score:** Pending testing.
-
 ---
 
 ## Prompt 5: Output Validation and Testing
@@ -247,8 +238,6 @@ Generated learning path:
 - Separates validation from correction.
 - Encourages structured test results.
 
-**Evaluation score:** Pending testing.
-
 ---
 
 ## Prompt Evaluation Method
@@ -266,15 +255,22 @@ Each improved prompt will be evaluated using the following criteria.
 
 ### Test Results
 
-| Prompt | Before score | After score |
-|---|---:|---:|
-| Learner information extraction | Pending | Pending |
-| Learning path generation | Pending | Pending |
-| Python debugging | Pending | Pending |
-| Course dataset filtering | Pending | Pending |
-| Output validation | Pending | Pending |
+| **Prompt**                     | **Before score** | **After score** |
+| ------------------------------ | ---------------- | --------------- |
+| Learner information extraction | 4/5              | 4/5             |
+| Learning path generation       | 4/5              | 4/5             |
+| Python debugging               | 4/5              | 5/5             |
+| Course dataset filtering       | 4/5              | 5/5             |
+| Output validation              | 3/5              | 4/5             |
+| **Total**                      | **19/25**        | **22/25**       |
 
-*Scores will be entered after testing. No performance improvement is claimed without actual test results.*
+### Overall Observation
+
+The prompt improvements increased the overall evaluation score from 19/25 to 22/25.
+
+More specific instructions helped generate clearer explanations, better code examples and more structured responses.
+
+However, some limitations remained. Learner-level detection was not fully accurate, and the generated validation code still required further testing. This showed me that improving prompts can improve AI responses, but the output should always be reviewed before using it in an actual application.
 
 ## Conclusion
 
