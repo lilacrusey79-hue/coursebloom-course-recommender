@@ -183,7 +183,7 @@ st.markdown("""
     bottom: 0;
     width: 130px;
     height: 60px;
-    background: radial-gradient(#175653 4px, transparent 5px) 0 0/22px 20px;
+    background: radial-gradient(#175653 2px, transparent 3px) 0 0/22px 20px;
 }
 
 @media (max-width: 800px) {
@@ -201,7 +201,7 @@ st.markdown("""
 .stApp button[kind="secondary"],
 .stApp [data-testid="stBaseButton-secondary"] {
     background: #FFFFFF;
-    border: 2px solid #175653;
+    border: 3px solid #175653;
 }
 
 .stApp button[kind="secondary"] p,
@@ -233,7 +233,7 @@ st.markdown("""
 }
 
 .stApp textarea::placeholder {
-    color: #667777 !important;
+    color: #175653 !important;
 }
 
 .stApp [data-baseweb="select"] input,
