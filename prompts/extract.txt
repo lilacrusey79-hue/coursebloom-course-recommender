@@ -20,3 +20,12 @@ Rules:
 - Consider the learner's previous knowledge and experience when determining their current level.
 - If the learner mentions knowing basic concepts or having prior experience in relevant skills, do not automatically classify them as a complete beginner.
 - Distinguish between beginner knowledge and having no prior knowledge.
+Before generating the final learning path:
+
+1. Add up the duration of all selected courses.
+2. Make sure the total duration does not exceed the learner's available study time.
+3. Check that every prerequisite course appears before the course that depends on it.
+4. Do not include a course if its required prerequisites are missing.
+5. Avoid repeating courses.
+6. If all relevant courses cannot fit within the available time, select the most important courses and clearly mention what is not covered.
+7. Verify the final course order and total hours before returning the response.
