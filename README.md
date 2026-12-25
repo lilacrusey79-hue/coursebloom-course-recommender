@@ -1,7 +1,8 @@
 # CourseBloom: Online Course Recommender (AI-54)
 
 ## Student Information
-Name: Divyadharshini V.L.
+Name: Divyadharshini V
+
 Course: Generative Artificial Intelligence (Generative AI)
 Project: AI-54 – Online Course Recommender
 
