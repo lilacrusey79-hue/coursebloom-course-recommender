@@ -17,3 +17,6 @@ Rules:
 - If no available skills are relevant to the goal, return an empty skills array.
 - Never invent skills or select unrelated skills to fill the array.
 - Do not generate unrelated course recommendations.
+- Consider the learner's previous knowledge and experience when determining their current level.
+- If the learner mentions knowing basic concepts or having prior experience in relevant skills, do not automatically classify them as a complete beginner.
+- Distinguish between beginner knowledge and having no prior knowledge.
